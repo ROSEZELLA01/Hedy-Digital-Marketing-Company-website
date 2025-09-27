@@ -1,0 +1,28 @@
+@import url('./header.css');
+@import url('./about.css');
+@import url('./offer.css');
+@import url('./textBg.css');
+@import url('./growth.css');
+@import url('./partners.css');
+@import url('./method.css');
+@import url('./project.css');
+@import url('./footer.css');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    /* 16px = 100%;
+    10px = 62.5%; */
+    font-size: 62.5%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 1.6rem; /* 16px */
+  line-height: 3rem;
+  padding-bottom: 0px;
+}

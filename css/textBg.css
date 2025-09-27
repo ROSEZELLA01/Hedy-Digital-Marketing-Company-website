@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  
+}
+.text-bg{
+    width: 100%;
+    height: 36rem;
+    background-image: url("../img/text\ bg.png");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;      
+}
+@media screen and (min-width: 1440px) {
+    .text-bg {
+        width: 1440px;
+        justify-self: center;
+      
+        /* height: 34rem; */
+    }
+
+}
+@media screen and (max-width: 1200px) {
+    .text-bg {
+        height: 30rem;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .text-bg {
+        height: 28rem;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .text-bg {
+        height: 24rem;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .text-bg {
+        height: 20rem;
+    }
+}
+@media screen and (max-width: 400px) {
+    .text-bg {
+        height: 18rem;
+    }
+}

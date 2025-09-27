@@ -1,0 +1,486 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  
+}
+header {
+  width: 100%;
+  position: relative;
+}
+.circle{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: -25px;
+    left: -25px;
+   
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0rem 1rem 3.4rem;
+    background-color: transparent;
+    margin: 0 28px 0px 74px;
+    position: absolute;
+    top: 0;
+    width: calc(100% - 102px); 
+    z-index: 1000;
+    
+}
+.nav-logo{
+    display: flex;
+    flex-direction: row;
+    gap:8rem;
+    align-items: center;
+    /* width: 40%; */
+}
+
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    list-style: none;
+}
+.nav-link > a{
+    color: #fff;
+    font-size: 1.8rem; /* 16px */
+    font-weight: 400;
+    line-height: 100%;
+    text-decoration: none;
+    
+}
+.nav-contact{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* width: 40%; */
+    gap: 4.4rem;
+}
+.nav-button{
+    width: 20.3rem;
+    height: 5rem;
+    background: linear-gradient(90deg, #D95DB0, #3344DC);
+    border-radius:10rem;
+    padding: 1.4rem 1.6rem;
+    border: none;
+    box-shadow: 1px 1px 17px 0 #0A090F40;
+}
+.nav-wavvy{
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    
+}
+.hero {
+  background-image: url(../img/hero\ bg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* height: 100vh; */
+  height: 810px;
+  margin: 0 74px 40px;
+  border-radius: 0 0 50px 50px;
+  padding-left: 80px;
+  display: flex;
+  align-items: center;
+  
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5.6rem ;
+    /* background-color: #242121; */
+    width: 672px;
+    height: 662px;
+}
+.hero-heading {
+  color: #fff;
+  font-size: 15rem; /* 40px */
+  font-weight: 500;
+
+  line-height: 100%;
+  font-family: "Inter", sans-serif;
+}
+
+.hero-text {
+  font-size: 2rem; /* 16px */
+  font-weight: 500;
+  line-height: 2.4rem;
+  width: 42rem;
+  height: 12.6rem;
+  background-color: #fff;
+  border-radius: 2rem;
+  display: flex;
+  flex-direction: row;
+  padding: 1.2rem;
+  gap: 1.6rem;
+  color: #0a090f;
+}
+
+.hero-video{
+width: 98px;
+height: 98px;
+object-fit: cover;
+}
+.hero-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 1rem;
+}
+.hero-description-link {
+  background: transparent;
+  color: #0000EE;
+  font-size: 1.6rem; /* 16px */
+  font-weight: 700;
+  line-height: 2rem;
+  padding: 0;
+  border-radius:0;
+  text-decoration: underline;
+  border: none;
+  text-underline-offset: 4px;
+}
+
+.hero-image{
+position: absolute;
+right: 0;
+top:40%;
+width: 54px;
+height: 172px;
+object-fit: cover;
+
+}
+
+.nav-burger{
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+}
+
+@media screen and (min-width:1440px){
+    header{
+        width:1440px;
+        justify-self: center;
+    }
+}
+
+@media screen and (max-width: 1020px){
+    nav{
+    padding: 2rem 0rem 1rem 2rem;
+    background-color: transparent;
+    margin: 0 20px 0px 40px;
+    width: calc(100% - 60px); 
+ 
+}
+
+.nav-logo{
+    gap:4rem;
+}
+.nav-links{
+    gap: 2rem;
+}
+.nav-link > a{
+    font-size: 1.6rem; /* 16px */
+} 
+.hero {
+  margin: 0 20px 40px 40px;
+  border-radius: 0 0 50px 50px;
+  padding-left: 20px;
+}  
+.nav-button{
+    width: fit-content;
+    height: fit-content;
+    border-radius:10rem;
+    padding: 1.2rem 1.6rem;
+}
+.nav-wavvy{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    
+}
+
+}
+
+@media screen and (max-width: 800px){
+    nav{
+    padding: 2rem 0rem 1rem 2rem;
+    background-color: transparent;
+    margin: 0 20px 0px 20px;
+    width: calc(100% - 60px); 
+ 
+}
+
+.nav-logo{
+    gap:4rem;
+}
+.nav-links{
+    gap: 2rem;
+    display: none
+}
+.nav-burger{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+}
+.burger-line{
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* margin-right: 20px; */
+}
+.hero {
+  margin: 0 20px 40px 20px;
+  border-radius: 0 0 50px 50px;
+  padding-left: 20px;
+}  
+.nav-button{
+    width: fit-content;
+    height: fit-content;
+    border-radius:10rem;
+    padding: 1.2rem 1.6rem;
+}
+.nav-wavvy{
+   display: none;
+}
+.hero-heading {
+  font-size: 10rem; /* 40px */
+}
+
+}
+@media screen and (max-width: 490px){
+    nav{
+    padding: 2rem 0rem 1rem 2rem;
+    background-color: transparent;
+    margin: 0 20px 0px 20px;
+    width: calc(100% - 60px); 
+ 
+}
+
+.nav-logo{
+    gap:4rem;
+}
+.nav-links{
+    gap: 2rem;
+    display: none
+}
+.nav-burger{
+    display: flex;
+}
+.burger-line{
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* margin-right: 20px; */
+}
+.hero {
+  margin: 0 20px 40px 20px;
+  border-radius: 0 0 50px 50px;
+  padding-left: 20px;
+  height: 600px;
+}  
+.nav-button{
+    display: none;
+}
+.hero-heading {
+  font-size: 8rem; /* 40px */
+}
+.hero-text {
+  font-size: 1.6rem; /* 16px */
+  font-weight: 500;
+  line-height: 2rem;
+  width: 80%;
+  height: fit-content;
+  padding: 0.6rem;
+  gap: 1.2rem;
+}
+
+.hero-video{
+width: 80px;
+height: 80px;
+object-fit: cover;
+}
+.hero-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 0.8rem;
+}
+.hero-description-link {
+  background: transparent;
+  color: #0000EE;
+  font-size: 1.4rem; /* 16px */
+  font-weight: 700;
+  line-height: 2rem;
+  text-underline-offset: 4px;
+}
+}
+@media screen and (max-width: 400px){
+    nav{
+    padding: 2rem 2rem 1rem 2rem;
+    background-color: transparent;
+    margin: 0 0px 0px 00px;
+    width: 100%; 
+ 
+}
+
+.nav-logo{
+    gap:4rem;
+}
+.nav-links{
+    gap: 2rem;
+    display: none
+}
+.nav-burger{
+    display: flex;
+}
+.burger-line{
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* margin-right: 20px; */
+}
+.hero {
+  margin: 0 00px 40px 00px;
+  border-radius: 0 0 50px 50px;
+  padding-left: 20px;
+  height: 600px;
+}  
+.nav-button{
+    display: none;
+}
+.hero-heading {
+  font-size: 6.5rem; /* 40px */
+}
+.hero-text {
+  font-size: 1.4rem; /* 16px */
+  font-weight: 500;
+  line-height: 2rem;
+  width: 85%;
+  height: fit-content;
+  padding: 0.6rem;
+  gap: 1.2rem;
+}
+
+.hero-video{
+width: 60px;
+height: 60px;
+object-fit: cover;
+}
+.hero-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 0.8rem;
+}
+.hero-description-link {
+  background: transparent;
+  color: #0000EE;
+  font-size: 1.2rem; /* 16px */
+  font-weight: 700;
+  line-height: 2rem;
+  text-underline-offset: 4px;
+}
+.hero-image{
+position: absolute;
+right: 0;
+top:30%;
+width: 54px;
+height: 172px;
+object-fit: cover;
+
+}
+}
+@media screen and (max-width: 354px){
+    nav{
+    padding: 2rem 2rem 1rem 2rem;
+    background-color: transparent;
+    margin: 0 0px 0px 00px;
+    width: 100%; 
+ 
+}
+
+.nav-logo{
+    gap:4rem;
+}
+.nav-links{
+    gap: 2rem;
+    display: none
+}
+.nav-burger{
+    display: flex;
+}
+.burger-line{
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* margin-right: 20px; */
+}
+.hero {
+  margin: 0 00px 40px 00px;
+  border-radius: 0 0 50px 50px;
+  padding-left: 20px;
+  height: 500px;
+}  
+.nav-button{
+    display: none;
+}
+.hero-heading {
+  font-size: 6rem; /* 40px */
+}
+.hero-text {
+  font-size: 1.2rem; /* 16px */
+  font-weight: 500;
+  line-height: 2rem;
+  width: 90%;
+  height: fit-content;
+  padding: 0.6rem;
+  gap: 1.2rem;
+}
+
+.hero-video{
+width: 70px;
+height: 70px;
+object-fit: cover;
+}
+.hero-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.4rem;
+    padding: 0.4rem;
+}
+.hero-description-link {
+  background: transparent;
+  color: #0000EE;
+  font-size: 1.2rem; /* 16px */
+  font-weight: 700;
+  line-height: 2rem;
+  text-underline-offset: 4px;
+}
+.hero-image{
+display:none
+
+}
+}

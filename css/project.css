@@ -1,0 +1,257 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  
+}
+.projects{
+    width: 100%;
+}
+.project-container{
+    /* width: 100%; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 7.4rem 12rem 7.4rem;
+}
+.project-heading{
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 36px;
+    color: #0A090F;
+    margin-bottom: 2rem;
+}
+.project-text{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #0A090F;
+    width: 360px;
+    margin-bottom: 10.2rem;
+}
+.project{
+    width: 30%;
+    height: auto;
+    object-fit: cover;
+}
+
+.project-images{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-end;
+    width: 65%;
+    gap: 4rem;
+   
+}
+
+.project-image{
+    width: 364px;
+    height: 420px;
+    object-fit: cover;
+}
+
+@media screen and (min-width:1440px){
+    .projects{
+        width: 1440px;
+        justify-self: center;
+    }
+   
+}
+
+@media screen and (max-width: 1300px) {
+  .project-container{
+    margin: 0 4rem 12rem 4rem;
+
+}
+}
+@media screen and (max-width: 1225px) {
+  .project-container{
+    margin: 0 4rem 12rem 4rem;
+    gap: 6rem;
+   flex-direction: column;
+}
+.project{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+.project-heading{
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 36px;
+    color: #0A090F;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.project-text{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #0A090F;
+    width: 70%;
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.project-images{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    gap: 4rem;
+   
+}
+.project-image{
+    width: 40%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 32px;
+}
+}
+@media screen and (max-width: 885px) {
+  .project-container{
+    margin: 0 2rem 12rem 2rem;
+    gap: 6rem;
+   flex-direction: column;
+}
+.project{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+.project-heading{
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 36px;
+    color: #0A090F;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.project-text{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #0A090F;
+    width: 70%;
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.project-images{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: calc(100% - 4rem);
+    gap: 4rem;
+   
+}
+.project-image{
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 32px;
+}
+}
+@media screen and (max-width: 650px) {
+  .project-container{
+    margin: 0 2rem 12rem 2rem;
+    gap: 6rem;
+   flex-direction: column;
+}
+.project{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+.project-heading{
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 36px;
+    color: #0A090F;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.project-text{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #0A090F;
+    width: 100%;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.project-images{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: calc(100% - 4rem);
+    gap: 2rem;
+   
+}
+.project-image{
+    width: 50%;
+    height: fit-content;
+    object-fit: cover;
+    border-radius: 32px;
+}
+}
+@media screen and (max-width: 500px) {
+  .project-container{
+    margin: 0 2rem 12rem 2rem;
+    gap: 6rem;
+   flex-direction: column;
+}
+.project{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+.project-heading{
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 36px;
+    color: #0A090F;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.project-text{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #0A090F;
+    width: 100%;
+    margin-bottom: 0rem;
+    text-align: center;
+}
+
+.project-images{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: calc(100% - 4rem);
+    gap: 2rem;
+    flex-wrap: wrap;
+   
+}
+.project-image{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    border-radius: 32px;
+}
+}
